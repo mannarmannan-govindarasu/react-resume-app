@@ -183,9 +183,25 @@ npm run dev
 
 ## 🚀 Deployment
 
-### AWS Deployment
+### Complete AWS Platform Setup (Recommended)
 
-See [aws-deploy.md](./aws-deploy.md) for detailed AWS deployment instructions.
+**New!** Automated infrastructure deployment with AWS CDK and CI/CD.
+
+Quick start:
+```bash
+./setup-aws-platform.sh
+```
+
+This creates:
+- ✅ Complete AWS infrastructure (S3, CloudFront, EC2, VPC)
+- ✅ Automated CI/CD pipeline (GitHub Actions)
+- ✅ Production-ready setup
+
+See [AWS_PLATFORM_SETUP.md](./AWS_PLATFORM_SETUP.md) for complete guide.
+
+### Manual AWS Deployment
+
+See [aws-deploy.md](./aws-deploy.md) for detailed manual AWS deployment instructions.
 
 Quick deployment steps:
 
