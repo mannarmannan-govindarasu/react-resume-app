@@ -6,8 +6,21 @@ const Experience = () => {
     {
       company: 'ELB Learning India Pvt. Ltd., Chennai',
       subtitle: '(USA Division of ELB Learning)',
+      position: 'Software Development Engineer',
+      period: 'Sep 2025 – Present',
+      location: 'Chennai',
+      achievements: [
+        'Enhanced Application Functionality: Developed and optimized client-side features using JavaScript and modern frameworks to boost user experience.',
+        'Secure Backend & API Development: Engineered robust database connectivity and implemented JWT-based authentication, ensuring secure and efficient data flow.',
+        'Cloud & Containerization: Utilized Docker and AWS for scalable deployments; reworked API calls to reduce latency and improve performance.',
+        'Agile Collaboration & Mentorship: Drove agile development practices, collaborated with cross-functional teams, and mentored new joiners in best coding practices.'
+      ]
+    },
+    {
+      company: 'ELB Learning India Pvt. Ltd., Chennai',
+      subtitle: '(USA Division of ELB Learning)',
       position: 'Associate Software Development Engineer',
-      period: 'May 2023 – Present',
+      period: 'May 2023 – Aug 2025',
       location: 'Chennai',
       achievements: [
         'Enhanced Application Functionality: Developed and optimized client-side features using JavaScript and modern frameworks to boost user experience.',
