@@ -55,7 +55,7 @@ const Contact = () => {
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-12">
+        <div className="">
           <motion.div
             variants={fadeInUp}
             initial="hidden"
@@ -98,10 +98,10 @@ const Contact = () => {
             </div>
           </motion.div>
 
-          <motion.div
+          {/* <motion.div
             variants={fadeInUp}
             initial="hidden"
-            whileInView="visible"
+            whileInView="hidden"
             viewport={{ once: true }}
           >
             <form onSubmit={handleSubmit} className="card space-y-6">
@@ -187,7 +187,7 @@ const Contact = () => {
                 )}
               </button>
             </form>
-          </motion.div>
+          </motion.div> */}
         </div>
       </section>
     </div>

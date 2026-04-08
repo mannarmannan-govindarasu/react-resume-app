@@ -25,7 +25,7 @@ const Projects = () => {
         'React.js client application',
         'Angular.js admin panel'
       ],
-      tech: ['React.js', 'Angular.js', 'PHP']
+      tech: ['React.js', 'Angular.js', 'PHP', 'MySQL']
     },
     {
       title: 'ChatGenie',

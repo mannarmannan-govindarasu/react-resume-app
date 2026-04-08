@@ -29,7 +29,7 @@ const About = () => {
           >
             <h2 className="text-2xl font-bold mb-4">Professional Summary</h2>
             <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-4">
-              Full-stack Software Developer with 3+ years of hands-on experience designing scalable,
+              Full-stack Software Developer with 4+ years of hands-on experience designing scalable,
               secure, and high-performance applications. Skilled in modern JavaScript frameworks (React,
               Vue.js), backend development (Node.js, Express.js, Nest.js), and cloud deployments (AWS,
               Docker).

@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
 import { Download, Mail, Phone, MapPin, ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
+import resumePdf from '../Assets/Mannar.pdf'
 
 const Home = () => {
   const containerVariants = {
@@ -75,10 +76,14 @@ const Home = () => {
               Get In Touch
               <ArrowRight size={20} />
             </Link>
-            <button className="btn-secondary flex items-center gap-2">
+            <a
+              href={resumePdf}
+              download="Mannar.pdf"
+              className="btn-secondary flex items-center gap-2"
+            >
               <Download size={20} />
               Download Resume
-            </button>
+            </a>
           </motion.div>
 
           <motion.div
@@ -86,15 +91,15 @@ const Home = () => {
             className="mt-20 grid grid-cols-1 md:grid-cols-3 gap-6"
           >
             <div className="card text-center">
-              <div className="text-4xl font-bold text-blue-600 dark:text-blue-400 mb-2">3+</div>
+              <div className="text-4xl font-bold text-blue-600 dark:text-blue-400 mb-2">4+</div>
               <div className="text-gray-600 dark:text-gray-400">Years Experience</div>
             </div>
             <div className="card text-center">
-              <div className="text-4xl font-bold text-blue-600 dark:text-blue-400 mb-2">10+</div>
+              <div className="text-4xl font-bold text-blue-600 dark:text-blue-400 mb-2">5+</div>
               <div className="text-gray-600 dark:text-gray-400">Projects Completed</div>
             </div>
             <div className="card text-center">
-              <div className="text-4xl font-bold text-blue-600 dark:text-blue-400 mb-2">5+</div>
+              <div className="text-4xl font-bold text-blue-600 dark:text-blue-400 mb-2">10+</div>
               <div className="text-gray-600 dark:text-gray-400">Technologies</div>
             </div>
           </motion.div>
